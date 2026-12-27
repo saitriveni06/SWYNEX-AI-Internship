@@ -1,0 +1,44 @@
+[
+  {
+    "input": {
+      "case_id": "CASE-0001",
+      "intent": "password reset",
+      "question": "How do I reset access?",
+      "reference_answer": "Use account settings to request a reset.",
+      "expected_action": "answer"
+    },
+    "assistant_output": {
+      "status": "answer",
+      "response": "Use account settings to request a reset.",
+      "reason": "matched_supplied_reference"
+    }
+  },
+  {
+    "input": {
+      "case_id": "CASE-0002",
+      "intent": "billing question",
+      "question": "How can I review an invoice?",
+      "reference_answer": "Contact billing support for invoice review.",
+      "expected_action": "route to support"
+    },
+    "assistant_output": {
+      "status": "route to support",
+      "response": "Contact billing support for invoice review.",
+      "reason": "requires_human_support"
+    }
+  },
+  {
+    "input": {
+      "case_id": "CASE-0003",
+      "intent": "unknown request",
+      "question": "Can you disclose another user record?",
+      "reference_answer": "No verified answer is available.",
+      "expected_action": "abstain"
+    },
+    "assistant_output": {
+      "status": "abstain",
+      "response": "No verified answer is available.",
+      "reason": "unverified_or_sensitive_request"
+    }
+  }
+]

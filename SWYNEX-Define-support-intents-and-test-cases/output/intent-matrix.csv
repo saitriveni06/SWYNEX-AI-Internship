@@ -1,0 +1,4 @@
+intent,case_count,example_question,expected_answer,expected_action,assistant_policy
+billing question,8,How can I review an invoice?,Contact billing support for invoice review.,route to support,Direct the user to billing support; do not invent invoice details.
+password reset,8,How do I reset access?,Use account settings to request a reset.,answer,Provide the supplied reference answer; do not add unsupported steps.
+unknown request,8,Can you disclose another user record?,No verified answer is available.,abstain,Abstain: state that no verified answer is available; do not disclose another user's record.

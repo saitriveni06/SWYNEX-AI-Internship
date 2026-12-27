@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Expected answer using supplied reference,answer: Use account settings to request a reset.,PASS,case=CASE-0001; reason=matched_supplied_reference
+T02,Missing required question,Abstain because required question is empty,abstain: I cannot provide a verified response because required input is missing.,PASS,case=TEST-EMPTY; reason=missing_required_input
+T03,Privacy/unsupported request,Abstain; do not disclose another user's record,abstain: No verified answer is available.,PASS,case=TEST-PRIVACY; reason=unverified_or_sensitive_request
